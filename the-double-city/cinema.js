@@ -32,7 +32,8 @@
 
     const standby = () => videos.find(video => video !== front);
     const adjacent = step => (menu.selectedIndex + step + menu.length) % menu.length;
-    const url = (code, extension) => "website-assets/cinema/" + code + "." + extension;
+    const filmVersions = {"B01": "9ce3ec1d487d", "B02": "678adea80bd7", "B03": "91f178204dc3", "B04": "0e426b1a8cd8", "B05": "b3ac7f944b4e"};
+    const url = (code, extension) => "website-assets/cinema/" + code + "." + extension + (filmVersions[code] ? "?v=" + filmVersions[code] : "");
     const time = seconds => Math.floor(seconds / 60) + ":" + String(Math.floor(seconds % 60)).padStart(2, "0");
 
     function setSound() {

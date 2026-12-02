@@ -165,8 +165,12 @@
       "film": "B01",
       "title": "01　光还在眼里",
       "path": "cinema/B01.mp4",
-      "bytes": 14212594,
-      "sha256": "1e9b1de77bd1b356e5ef13fc3f9284d2d83ce400f7200d85064a1433afcfd191"
+      "bytes": 14213717,
+      "sha256": "9ce3ec1d487dac47afc45f3233d17f78000591e3ea2aca05532f4209a3500217",
+      "width": 1024,
+      "height": 576,
+      "duration_seconds": 48,
+      "revision": "2026-12-02：人声消音修订；B04同时采用前段、中段及结尾倒影替换画面"
     },
     {
       "film": "B01",
@@ -179,8 +183,12 @@
       "film": "B02",
       "title": "02　隔着一道绿",
       "path": "cinema/B02.mp4",
-      "bytes": 8943960,
-      "sha256": "b0a5f18521e27a4988739073737458b8f51269cac1b6767433bf10bfa374818f"
+      "bytes": 8943993,
+      "sha256": "678adea80bd755e9c37350070415aad5d4986b103c719deb07c8945bc112280b",
+      "width": 1024,
+      "height": 576,
+      "duration_seconds": 36,
+      "revision": "2026-12-02：人声消音修订；B04同时采用前段、中段及结尾倒影替换画面"
     },
     {
       "film": "B02",
@@ -193,8 +201,12 @@
       "film": "B03",
       "title": "03　擦肩未遂",
       "path": "cinema/B03.mp4",
-      "bytes": 11819104,
-      "sha256": "12c7d99dd453e7401b24b6af3a5ca2f41caca7b94609059e26c5e56ba7ae5f16"
+      "bytes": 11819279,
+      "sha256": "91f178204dc3a2fb3068f92c3dfa9de7ea501babead21883f678ae26414ca592",
+      "width": 1024,
+      "height": 576,
+      "duration_seconds": 40,
+      "revision": "2026-12-02：人声消音修订；B04同时采用前段、中段及结尾倒影替换画面"
     },
     {
       "film": "B03",
@@ -207,22 +219,34 @@
       "film": "B04",
       "title": "04　街道向内弯",
       "path": "cinema/B04.mp4",
-      "bytes": 9270298,
-      "sha256": "4c91a009be12c4ca29a9d68847fc729cdf4c86898a617b8d202f4f4216dc0bc6"
+      "bytes": 13354505,
+      "sha256": "0e426b1a8cd8ae4828575a5445ff39487080937beabd80c3115fa6bf87b1e8ec",
+      "width": 1024,
+      "height": 576,
+      "duration_seconds": 44,
+      "revision": "2026-12-02：人声消音修订；B04同时采用前段、中段及结尾倒影替换画面"
     },
     {
       "film": "B04",
       "title": "04　街道向内弯",
       "path": "cinema/B04.webp",
-      "bytes": 32314,
-      "sha256": "8ba65ce2dd588efee355a2504f3598d6bc98a6f63484a51a1c2f2139a2f11a7c"
+      "bytes": 14478,
+      "sha256": "e0341779c27a892453fd11986009080c4b4891a6435d9bf256111815faa3e34f",
+      "width": 800,
+      "height": 450,
+      "requested_seek_seconds": 7,
+      "revision": "2026-12-02：新版B04片内7秒金属顶棚反光"
     },
     {
       "film": "B05",
       "title": "05　灯灭以后",
       "path": "cinema/B05.mp4",
-      "bytes": 6778555,
-      "sha256": "847f54ffc1e2203de14d35c190c16e88e304d2f695aedfc7b2944a0777cb7740"
+      "bytes": 6778315,
+      "sha256": "b3ac7f944b4e41c4721d76dd7ecebb8597da5d103259a7357d11e6546f29476c",
+      "width": 1024,
+      "height": 576,
+      "duration_seconds": 36,
+      "revision": "2026-12-02：人声消音修订；B04同时采用前段、中段及结尾倒影替换画面"
     },
     {
       "film": "B05",
