@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#204cf4"><meta name="description" content="双面都市：交通系统的城市效率与人的感受冲突。一个关于方向、等待与感知的实验性城市影像研究。"><title>观察笔记 — 双面都市 / THE DOUBLE CITY</title><link rel="icon" href="website-assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body class="page-notes" data-page="notes"><a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header"><a class="wordmark" href="index.html" aria-label="双面都市首页">双面都市<span>THE DOUBLE CITY</span></a><button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">目录 <span>＋</span></button><nav id="site-nav" aria-label="主导航"><a href="index.html" ><span class="nav-index">00</span>HOME<span class="nav-zh">进入城市</span></a>
+<a href="routes.html" ><span class="nav-index">01</span>ROUTES<span class="nav-zh">移动切片</span></a>
+<a href="archive.html" ><span class="nav-index">02</span>ARCHIVE<span class="nav-zh">影像档案</span></a>
+<a href="data.html" ><span class="nav-index">03</span>DATA<span class="nav-zh">数字的边界</span></a>
+<a href="notes.html" aria-current="page"><span class="nav-index">04</span>NOTES<span class="nav-zh">观察笔记</span></a>
+<a href="about.html" ><span class="nav-index">05</span>ABOUT<span class="nav-zh">关于项目</span></a>
+<a href="field.html" ><span class="nav-index">06</span>FIELD<span class="nav-zh">地图与问卷</span></a></nav></header>
+<main id="main" tabindex="-1"><section class="notes-opening section-pad">
+  <div class="section-meta">
+    <span>04 / NOTES</span><span>一次经过，留下一个问题</span>
+  </div>
+  <div class="notes-title">
+    <h1>不要急着<br /><em>归纳城市。</em></h1>
+    <img
+      src="website-assets/photography/storefront.webp"
+      width="1024"
+      height="576"
+      alt="经过熔红与淡黄分离的街面及店铺影像"
+      loading="eager"
+    /><span aria-hidden="true">NOTE<br />TO SELF.</span>
+  </div>
+  <div class="notes-workspace">
+    <div class="observation-prompts">
+      <p class="eyebrow">观察提示 / 不是预设答案</p>
+      <div role="group" aria-label="选择观察阶段" class="phase-tabs">
+        <button data-phase="0" aria-pressed="true">出发</button
+        ><button data-phase="1" aria-pressed="false">经过</button
+        ><button data-phase="2" aria-pressed="false">停留</button
+        ><button data-phase="3" aria-pressed="false">回看</button>
+      </div>
+      <h2 id="phase-question">出发之前，<br />你已经决定了什么？</h2>
+      <p id="phase-copy">
+        记下原本的目的与方向。途中发生的偏移，可以稍后再解释。
+      </p>
+      <p class="research-note">
+        笔记保存在当前浏览器。没写完的草稿可以在此标签页续写，导出文件也会带上草稿。
+      </p>
+    </div>
+    <form id="note-form">
+      <label for="note-title">给这次观察一个标题 <span>01 / TITLE</span></label
+      ><input
+        id="note-title"
+        name="title"
+        maxlength="100"
+        required
+        placeholder="一个箭头之外"
+      /><label for="note-body"
+        >此刻，看见了什么？ <span>02 / OBSERVATION</span></label
+      ><textarea
+        id="note-body"
+        name="body"
+        rows="5"
+        maxlength="8000"
+        required
+        placeholder="可以是一处边界、一束光，或一次没有发生的抵达。"
+      ></textarea>
+      <div class="note-form-bottom">
+        <button class="solid-button" type="submit">留下记录 ↗</button
+        ><span id="save-status" role="status"></span>
+      </div>
+    </form>
+  </div>
+</section>
+<section class="notes-records section-pad">
+  <div class="section-meta">
+    <h2>留下的片段 <span id="notes-count">00</span></h2>
+    <button id="export-notes" class="text-link">导出我的笔记 ↓</button>
+  </div>
+  <div id="notes-board"></div>
+  <p id="notes-empty">
+    这里还没有记录。<br /><span>从一次微小的经过开始。</span>
+  </p>
+  <div id="note-undo" hidden>
+    <span>已移除这则笔记。</span><button class="text-link">撤销</button>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><a class="footer-next" href="about.html"><span class="eyebrow">继续观察 / NEXT CHAPTER</span><span>关于项目<b aria-hidden="true">↗</b></span></a><div class="footer-meta"><span>双面都市<br>城市运行结构 × 个体感知痕迹</span><a href="about.html#sources">影像来源与项目说明 ↗</a><a href="#main">回到顶部 ↑</a></div></footer>
+<div class="live-status sr-only" role="status" aria-live="polite"></div></body></html>

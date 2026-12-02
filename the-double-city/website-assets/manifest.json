@@ -1,0 +1,632 @@
+{
+  "policy": "Real DV frames; artistic grades/montage; no generated city details; no inferred location/time/route identities. AI texture explicitly labelled.",
+  "sources": [
+    {
+      "key": "road",
+      "source_id": "AS043",
+      "source_sha256": "179ad75f1ec3a3b2d70002292f6fc63a7510d82507db6fbff9a3b4237a1ec0d5",
+      "requested_seek_seconds": 5.03,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00109.MPG"
+    },
+    {
+      "key": "reflection",
+      "source_id": "AS034",
+      "source_sha256": "c5863fdf38252935b4c2cf3d71f3e0866d06f01bb6c290d5d6650eeed42b81ad",
+      "requested_seek_seconds": 52.704,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00100.MPG"
+    },
+    {
+      "key": "crowd",
+      "source_id": "AS037",
+      "source_sha256": "5585b63620c6163fc7ca1a15715001429d0d11098cc8ad4c010e4384b5695790",
+      "requested_seek_seconds": 29.952,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00103.MPG"
+    },
+    {
+      "key": "storefront",
+      "source_id": "AS050",
+      "source_sha256": "85eb02bffa136a6a79899668535d57aa491abc16a3168fa6e1da0cb1c38579dd",
+      "requested_seek_seconds": 47.808,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00116.MPG"
+    },
+    {
+      "key": "crosswalk",
+      "source_id": "AS039",
+      "source_sha256": "4a2ea0a5b458fb71899618dbf0ee54a631f2b923f828db57466adf0e97917ce1",
+      "requested_seek_seconds": 8.064,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00105.MPG"
+    },
+    {
+      "key": "sun",
+      "source_id": "AS051",
+      "source_sha256": "cab59902dbe8233b09de1a57b68ce099bc06062bc5ceb823e94671c9bfa986b1",
+      "requested_seek_seconds": 19.008,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00117.MPG"
+    },
+    {
+      "key": "night",
+      "source_id": "AS056",
+      "source_sha256": "dc7ef71e01c6100ad1d291ae06b73a8ca517935e1eba5b85b8b0b80124f34f80",
+      "requested_seek_seconds": 129.096,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00122.MPG"
+    },
+    {
+      "key": "facade",
+      "source_id": "AS029",
+      "source_sha256": "3918a273527168f74d545a5f1166bec9e95f3a61218265c8dbc61abc167fffd4",
+      "requested_seek_seconds": 6.336,
+      "display_transform": "720x576 SAR64:45 -> 1024x576 SAR1:1; no generative detail enhancement",
+      "capture_date": null,
+      "location": null,
+      "route_assignment": null,
+      "source_file": "M2U00095.MPG"
+    }
+  ],
+  "assets": [
+    {
+      "film": "A01",
+      "title": "01　按线通过",
+      "path": "cinema/A01.mp4",
+      "bytes": 9044323,
+      "sha256": "bfbf3e3b2e2508e9bc385c5e4966a3082f94245ca5942a2a749e25cd8bf2f688"
+    },
+    {
+      "film": "A01",
+      "title": "01　按线通过",
+      "path": "cinema/A01.webp",
+      "bytes": 23142,
+      "sha256": "6926ff6c3a0e24474a700af9ea1e06e45a7a85b25e0afbf3eab8e6506751e7e1"
+    },
+    {
+      "film": "A02",
+      "title": "02　立面取样",
+      "path": "cinema/A02.mp4",
+      "bytes": 12943307,
+      "sha256": "757d4b79b249f652389f602ce9b61dd590882759170ae2290a2687263ca80a0c"
+    },
+    {
+      "film": "A02",
+      "title": "02　立面取样",
+      "path": "cinema/A02.webp",
+      "bytes": 39570,
+      "sha256": "caf208691627494ec50f17fb4abce1e4151f0402fa348566c0f7c084c83ba352"
+    },
+    {
+      "film": "A03",
+      "title": "03　准入线",
+      "path": "cinema/A03.mp4",
+      "bytes": 12659815,
+      "sha256": "99e43c1fade5f6faaeac6fb0deb13fa91ee896b647bda0fa56c07729c5393950"
+    },
+    {
+      "film": "A03",
+      "title": "03　准入线",
+      "path": "cinema/A03.webp",
+      "bytes": 27608,
+      "sha256": "d87f1ea618733423513792c66dd4aaf19ac0551be801cc7eeea26d874f566f86"
+    },
+    {
+      "film": "A04",
+      "title": "04　流量截面",
+      "path": "cinema/A04.mp4",
+      "bytes": 8896753,
+      "sha256": "6d98b8be266aacb78baf5f2ba0c1f1b9a87193c4b2364a6a84aa2c05690e63f6"
+    },
+    {
+      "film": "A04",
+      "title": "04　流量截面",
+      "path": "cinema/A04.webp",
+      "bytes": 40006,
+      "sha256": "e971f0b281acdcb992d6fda93f6cc835483172626c6a9d8ffa931d947229508f"
+    },
+    {
+      "film": "A05",
+      "title": "05　空档",
+      "path": "cinema/A05.mp4",
+      "bytes": 6168507,
+      "sha256": "360f0501c2d255bccf70dd1d7a2d4aaf314d5f1b306297d8c8c6d5d449237ba5"
+    },
+    {
+      "film": "A05",
+      "title": "05　空档",
+      "path": "cinema/A05.webp",
+      "bytes": 22414,
+      "sha256": "625903cb998c1edcb7438a9a426d9311b98a15cd961639057e048cac3927892e"
+    },
+    {
+      "film": "B01",
+      "title": "01　光还在眼里",
+      "path": "cinema/B01.mp4",
+      "bytes": 14212594,
+      "sha256": "1e9b1de77bd1b356e5ef13fc3f9284d2d83ce400f7200d85064a1433afcfd191"
+    },
+    {
+      "film": "B01",
+      "title": "01　光还在眼里",
+      "path": "cinema/B01.webp",
+      "bytes": 30948,
+      "sha256": "6949ee5665562026c4d8875d41cc3dfcefef62f7d1231c5f196c735832aacd2e"
+    },
+    {
+      "film": "B02",
+      "title": "02　隔着一道绿",
+      "path": "cinema/B02.mp4",
+      "bytes": 8943960,
+      "sha256": "b0a5f18521e27a4988739073737458b8f51269cac1b6767433bf10bfa374818f"
+    },
+    {
+      "film": "B02",
+      "title": "02　隔着一道绿",
+      "path": "cinema/B02.webp",
+      "bytes": 19652,
+      "sha256": "d40f078c8f553f30365d7bc7e4ef5ee13e9c40478f2079996c36eefe6582d5e7"
+    },
+    {
+      "film": "B03",
+      "title": "03　擦肩未遂",
+      "path": "cinema/B03.mp4",
+      "bytes": 11819104,
+      "sha256": "12c7d99dd453e7401b24b6af3a5ca2f41caca7b94609059e26c5e56ba7ae5f16"
+    },
+    {
+      "film": "B03",
+      "title": "03　擦肩未遂",
+      "path": "cinema/B03.webp",
+      "bytes": 38978,
+      "sha256": "5e7857b11608e5b612b5a60d6dea3954c6e112dd5db189b3dc16d1c8930b18c4"
+    },
+    {
+      "film": "B04",
+      "title": "04　街道向内弯",
+      "path": "cinema/B04.mp4",
+      "bytes": 9270298,
+      "sha256": "4c91a009be12c4ca29a9d68847fc729cdf4c86898a617b8d202f4f4216dc0bc6"
+    },
+    {
+      "film": "B04",
+      "title": "04　街道向内弯",
+      "path": "cinema/B04.webp",
+      "bytes": 32314,
+      "sha256": "8ba65ce2dd588efee355a2504f3598d6bc98a6f63484a51a1c2f2139a2f11a7c"
+    },
+    {
+      "film": "B05",
+      "title": "05　灯灭以后",
+      "path": "cinema/B05.mp4",
+      "bytes": 6778555,
+      "sha256": "847f54ffc1e2203de14d35c190c16e88e304d2f695aedfc7b2944a0777cb7740"
+    },
+    {
+      "film": "B05",
+      "title": "05　灯灭以后",
+      "path": "cinema/B05.webp",
+      "bytes": 6394,
+      "sha256": "892c9ed5a0ead103b5f16a6edfd9a01c91944c2f4b9ef8370d3d5183b02458b4"
+    },
+    {
+      "width": 1800,
+      "height": 1294,
+      "sources": [
+        "AS043",
+        "AS037",
+        "AS029",
+        "AS051",
+        "AS056"
+      ],
+      "process": "Artistic montage, web derivative; AI paper auxiliary only",
+      "path": "concept-zero.webp",
+      "bytes": 360514,
+      "sha256": "10b5d8fb828129456b1ffdd15ed449ac2477c1c056136a223e56ef9a52ea346c"
+    },
+    {
+      "width": 452,
+      "height": 660,
+      "role": "双卷短片收藏套装封套图",
+      "transform": "当前包装设计图的网页导出；正面图按封套正面裁切。",
+      "path": "edition/box-front.webp",
+      "bytes": 40428,
+      "sha256": "5b34a245afd083d7ac17f38b4afa8404ed394639874e400ee4f28dbab5d605c8"
+    },
+    {
+      "width": 1432,
+      "height": 932,
+      "role": "双卷短片收藏套装封套图",
+      "transform": "当前包装设计图的网页导出；正面图按封套正面裁切。",
+      "path": "edition/box.webp",
+      "bytes": 161016,
+      "sha256": "bb6a365ca312f2c507f3fb626bb593fe410af66b24b4969f0d006c03457e4280"
+    },
+    {
+      "width": 490,
+      "height": 660,
+      "role": "双卷短片收藏套装封套图",
+      "transform": "当前包装设计图的网页导出；正面图按封套正面裁切。",
+      "path": "edition/volume-a-front.webp",
+      "bytes": 56600,
+      "sha256": "184a0739862749e05e6124625cc49cbf989ed4e1d6654ab7ffbdd082ac970678"
+    },
+    {
+      "width": 1500,
+      "height": 970,
+      "role": "双卷短片收藏套装封套图",
+      "transform": "当前包装设计图的网页导出；正面图按封套正面裁切。",
+      "path": "edition/volume-a.webp",
+      "bytes": 177486,
+      "sha256": "f89685a9d727bb591ca7930fca46621c31f1aa33d6db4f3174506efb5c84a350"
+    },
+    {
+      "width": 490,
+      "height": 660,
+      "role": "双卷短片收藏套装封套图",
+      "transform": "当前包装设计图的网页导出；正面图按封套正面裁切。",
+      "path": "edition/volume-b-front.webp",
+      "bytes": 30476,
+      "sha256": "6bff77a3895aba90cc0c34ce274d31d768a88a8f9fae0d372eade38077346197"
+    },
+    {
+      "width": 1500,
+      "height": 970,
+      "role": "双卷短片收藏套装封套图",
+      "transform": "当前包装设计图的网页导出；正面图按封套正面裁切。",
+      "path": "edition/volume-b.webp",
+      "bytes": 110260,
+      "sha256": "e16f8835361cac73f7720ceb2292837348865132c6a2daa2b9c19e339973655b"
+    },
+    {
+      "path": "field/cut-1.webp",
+      "bytes": 22756,
+      "sha256": "39c04c35ee6593598b20c078005d849afc60dab0f2ec6fa5ccfc4a338b5eecb0"
+    },
+    {
+      "path": "field/cut-2.webp",
+      "bytes": 22156,
+      "sha256": "db49d2fd043f8a319d0ea7ec9716e4cffb50b8edcd7e1cdb8ec44024ed8d8bb1"
+    },
+    {
+      "path": "field/cut-3.webp",
+      "bytes": 10904,
+      "sha256": "c5a42a5069082842f875cfba98c72f7bd2932821870390ecd188497d5215f1b1"
+    },
+    {
+      "path": "field/luban-atlas.pdf",
+      "bytes": 5622545,
+      "sha256": "57511b7206a23a3cf6238d094d8d2b4945c052d569121875201f3a98479e034d"
+    },
+    {
+      "path": "field/region.webp",
+      "bytes": 522512,
+      "sha256": "a5bbc4dad9ffc6781037ebdebbfdc95c5d539e213741b7de0b18b5e4cf188edc"
+    },
+    {
+      "dimensions": [
+        1440,
+        1036
+      ],
+      "source_sha256": "27ff46ef21637bd37013616d06a6332a8580eb143438be16fbe491a3efbf8bc5",
+      "sources": [
+        {
+          "id": "AS045",
+          "requested_seek_seconds": 34.445,
+          "source_file": "M2U00111.MPG"
+        },
+        {
+          "id": "AS033",
+          "requested_seek_seconds": 31.075,
+          "source_file": "M2U00099.MPG"
+        }
+      ],
+      "role": "关于页的手册跨页",
+      "transform": "缩小手册P28–29裁切版并编码WebP",
+      "public_use": "待核实",
+      "path": "handbook/reading-absence.webp",
+      "bytes": 249674,
+      "sha256": "b183609d389ed35ddfb49326c3303d08da3160e0cf67e310c5cce1923bf7ae76"
+    },
+    {
+      "dimensions": [
+        1024,
+        576
+      ],
+      "requested_seek_seconds": 2.89,
+      "source_id": "AS041",
+      "source_sha256": "f44f1aba5bfdee624f1306b734e7ac67957bdddf6bdcc2c577c179e3c4d15f93",
+      "role": "路线页的车轮与车体局部",
+      "transform": "复用手册透明抠像，WebP无损编码",
+      "public_use": "待核实",
+      "original_file": "M2U00107.MPG",
+      "path": "handbook/wheel-cutout.webp",
+      "bytes": 212732,
+      "sha256": "82ef922ba310c493957b6109db3fe6c6177a238b05714f70b6d0413492fe64e1"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS039"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/crosswalk.webp",
+      "bytes": 67210,
+      "sha256": "8e18ee7ad297b28ce3282a5878af6bf7eb982b299e4e8517a21a25e2d08b8511"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS037"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/crowd.webp",
+      "bytes": 104066,
+      "sha256": "e8a25069a085e4f625d06a8eaeb834faceb0e8897342a9171af2499536d0a132"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS029"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/facade.webp",
+      "bytes": 74494,
+      "sha256": "8958bef0c3705350025c8e829d2a6b70ba48a642cd6a62613ec14d00ff70840c"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS056"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/night.webp",
+      "bytes": 49358,
+      "sha256": "e76487478ee35c2264ad41ec1c3e9880d23e966735e9414328e84faf5079666a"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS034"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/reflection.webp",
+      "bytes": 79852,
+      "sha256": "047c7643d3b06f7865f81e7df8413963e8da71834411ec877395cb4f49630fb4"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS043"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/road.webp",
+      "bytes": 110212,
+      "sha256": "64d44036cbd9e215b7bb795613c35575eb733297accd001394c7fa4bd697a401"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS050"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/storefront.webp",
+      "bytes": 101112,
+      "sha256": "22c8daa09315a54bf1c22ad3bda1e5da1ed30af4d59b290a1d20d70af9770272"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS051"
+      ],
+      "process": "Uncoloured display-corrected DV frame; no generated enhancement",
+      "path": "original/sun.webp",
+      "bytes": 89150,
+      "sha256": "86348ce7e00309452cc4ac44f0165032ba8799f2bf024c330213a5e962cf763a"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS039"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/crosswalk.webp",
+      "bytes": 93008,
+      "sha256": "c8871b6685be987d486e38c4d4edb624182ae3dd062526889b56802791e825ad"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS037"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/crowd.webp",
+      "bytes": 116374,
+      "sha256": "c0115fe0098a226ad55dea8c9ca779510297fc51cf8a35369b3a2f23c2e58648"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS029"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/facade.webp",
+      "bytes": 80904,
+      "sha256": "e05e73d6354b7be8e3407dd394b8559f01fac749da5f182b8b059426c6d29a30"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS056"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/night.webp",
+      "bytes": 10310,
+      "sha256": "5986d7c6f19b8ddde7f4a4365149df08e79553a3a04c1c462d3eb39c844fca44"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS034"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/reflection.webp",
+      "bytes": 89032,
+      "sha256": "bbe19a9115b3c460f6c4e5bf340b4e23e4844227c1722e6b3f781f3dc673554e"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS043"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/road.webp",
+      "bytes": 118032,
+      "sha256": "95a8eb7fd6be2575941e566e030aba133b2b8433280aa302c52419ade2d04c5a"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS050"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/storefront.webp",
+      "bytes": 65772,
+      "sha256": "5b0bfb65982178e8738b8c30eb7c2d2531dd487f4ec0bf2df77c0c0691e75c88"
+    },
+    {
+      "width": 1024,
+      "height": 576,
+      "sources": [
+        "AS051"
+      ],
+      "process": "Photoshop native curves and gradient maps from CONCEPT ZERO",
+      "path": "photography/sun.webp",
+      "bytes": 74690,
+      "sha256": "e452bf7713eb6ebe13ed67819ea423b461bedc7b8f5fe7c4a7f3a577ec05ae39"
+    },
+    {
+      "width": 2200,
+      "height": 1581,
+      "sources": [
+        "AS037"
+      ],
+      "process": "Independently exported transparent Photoshop layers from the visual master",
+      "path": "scene/body.webp",
+      "bytes": 29784,
+      "sha256": "c0be2857b2a2fbfcd20c6f2ce23dc47fc205c42c8029074a7c9eb1deed4a3a02"
+    },
+    {
+      "width": 2200,
+      "height": 1581,
+      "sources": [
+        "AS037"
+      ],
+      "process": "Independently exported transparent Photoshop layers from the visual master",
+      "path": "scene/crowd.webp",
+      "bytes": 86928,
+      "sha256": "b9756d470330171cdde3c2ebd2607dc1caf50806eecc2a825cec05b1bd17f22f"
+    },
+    {
+      "width": 2200,
+      "height": 1581,
+      "sources": [
+        "AS051"
+      ],
+      "process": "Independently exported transparent Photoshop layers from the visual master",
+      "path": "scene/daylight.webp",
+      "bytes": 325672,
+      "sha256": "dffbb2815e70ab48f6ceeaffe8a14ef692a713b98d3d1817569024dbe8d07d85"
+    },
+    {
+      "width": 2200,
+      "height": 1581,
+      "sources": [
+        "AS029"
+      ],
+      "process": "Independently exported transparent Photoshop layers from the visual master",
+      "path": "scene/facade-back.webp",
+      "bytes": 75370,
+      "sha256": "70103d883c8000874a87829319dedd24df53693de79c89e93678e9bc1341c981"
+    },
+    {
+      "width": 2200,
+      "height": 1581,
+      "sources": [
+        "AS029"
+      ],
+      "process": "Independently exported transparent Photoshop layers from the visual master",
+      "path": "scene/facade.webp",
+      "bytes": 31448,
+      "sha256": "bf790b8bd1dcc8500dda5db8aa8a70dd2e17e2de3b3e321e2ff614ab7708f500"
+    },
+    {
+      "width": 2200,
+      "height": 1581,
+      "sources": [
+        "AS056"
+      ],
+      "process": "Independently exported transparent Photoshop layers from the visual master",
+      "path": "scene/night.webp",
+      "bytes": 73594,
+      "sha256": "ddeb9b5da5aa65633c7fd67dd300fee0bf228814ae91ce7d6a649607ca83c8cc"
+    },
+    {
+      "width": 2200,
+      "height": 1581,
+      "sources": [
+        "AS043"
+      ],
+      "process": "Independently exported transparent Photoshop layers from the visual master",
+      "path": "scene/road.webp",
+      "bytes": 155250,
+      "sha256": "4783a49e36777b61a7b8c78d8e8f493931e25625a9acf9b1fd66c4201d3671b3"
+    },
+    {
+      "width": 1200,
+      "height": 800,
+      "sources": [],
+      "process": "AI-generated material texture from CONCEPT ZERO; not project photography",
+      "path": "textures/paper.webp",
+      "bytes": 69016,
+      "sha256": "740ef97763cf5cd0bb12e0117480695445673d81f320633071962a0eecdbea2e"
+    }
+  ]
+}

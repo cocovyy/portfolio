@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#204cf4"><meta name="description" content="双面都市：交通系统的城市效率与人的感受冲突。一个关于方向、等待与感知的实验性城市影像研究。"><title>影像档案 — 双面都市 / THE DOUBLE CITY</title><link rel="icon" href="website-assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body class="page-archive" data-page="archive"><a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header"><a class="wordmark" href="index.html" aria-label="双面都市首页">双面都市<span>THE DOUBLE CITY</span></a><button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">目录 <span>＋</span></button><nav id="site-nav" aria-label="主导航"><a href="index.html" ><span class="nav-index">00</span>HOME<span class="nav-zh">进入城市</span></a>
+<a href="routes.html" ><span class="nav-index">01</span>ROUTES<span class="nav-zh">移动切片</span></a>
+<a href="archive.html" aria-current="page"><span class="nav-index">02</span>ARCHIVE<span class="nav-zh">影像档案</span></a>
+<a href="data.html" ><span class="nav-index">03</span>DATA<span class="nav-zh">数字的边界</span></a>
+<a href="notes.html" ><span class="nav-index">04</span>NOTES<span class="nav-zh">观察笔记</span></a>
+<a href="about.html" ><span class="nav-index">05</span>ABOUT<span class="nav-zh">关于项目</span></a>
+<a href="field.html" ><span class="nav-index">06</span>FIELD<span class="nav-zh">地图与问卷</span></a></nav></header>
+<main id="main" tabindex="-1"><section class="archive-opening section-pad">
+  <div class="section-meta">
+    <span>02 / ARCHIVE</span><span>源帧 / 色层 / 不连续的观看</span>
+  </div>
+  <div class="archive-title">
+    <h1>碎片，有自己的<br /><em>秩序。</em></h1>
+    <p>8帧真实影像。<br />靠近一张，或让它们彼此干扰。</p>
+  </div>
+  <div class="archive-toolbar">
+    <div role="group" aria-label="筛选影像" class="archive-filters">
+      <button data-filter="all" aria-pressed="true">全部 <sup>08</sup></button
+      ><button data-filter="order" aria-pressed="false">运行结构</button
+      ><button data-filter="body" aria-pressed="false">身体经过</button
+      ><button data-filter="light" aria-pressed="false">光与残影</button>
+    </div>
+    <button class="archive-layer-toggle" data-original aria-pressed="false">
+      色层 / <span>查看底片 ↗</span>
+    </button>
+  </div>
+  <p id="archive-count" class="eyebrow" aria-live="polite">
+    08 FRAMES / 点击影像翻阅
+  </p>
+  <div class="archive-wall" id="archive-wall"></div>
+  <noscript
+    ><p>
+      影像索引需要JavaScript。仍可<a href="website-assets/manifest.json"
+        >读取完整素材清单</a
+      >。
+    </p></noscript
+  >
+</section>
+<section class="archive-end section-pad">
+  <span class="large-asterisk" aria-hidden="true">＊</span>
+  <p>同一张照片，<br />不止一种显影。</p>
+  <a class="text-link" href="data.html">画面里的数字，可以说明什么？ ↗</a>
+</section>
+<div class="archive-scrim" hidden aria-hidden="true"></div>
+<dialog id="image-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-top">
+    <span id="dialog-counter" class="eyebrow"></span
+    ><button id="dialog-close" autofocus aria-label="关闭影像">关闭 ×</button>
+  </div>
+  <div class="dialog-layout">
+    <figure class="compare-sheet">
+      <div class="compare-stage">
+        <img id="dialog-image" width="1024" height="576" alt="">
+        <img id="dialog-overlay" width="1024" height="576" alt="" aria-hidden="true">
+        <span class="compare-seam" aria-hidden="true"></span>
+        <input id="layer-split" type="range" min="0" max="100" value="0" aria-label="拖动比较底片与实验色层">
+      </div>
+      <figcaption><span>底片</span><b>← 拖动对照 →</b><span>实验色层</span></figcaption>
+    </figure>
+    <div class="dialog-info">
+      <p class="eyebrow" id="dialog-id"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <dl>
+        <dt>原录像</dt>
+        <dd id="dialog-file"></dd>
+        <dt>抽帧偏移 / seek</dt>
+        <dd id="dialog-seek"></dd>
+      </dl>
+      <button id="dialog-layer" class="text-link" aria-pressed="false">
+        查看未调色底片 ↗
+      </button>
+      <p class="research-note">
+        此处时间取自原录像，可用来定位这一帧。
+      </p>
+      <button type="button" id="dialog-copy" hidden>复制这帧链接</button>
+      <small id="dialog-share-status" role="status"></small>
+    </div>
+  </div>
+  <div class="dialog-bottom">
+    <button id="dialog-prev">← 上一帧</button
+    ><button id="dialog-next">下一帧 →</button>
+  </div>
+</dialog>
+</main>
+<footer class="site-footer"><a class="footer-next" href="data.html"><span class="eyebrow">继续观察 / NEXT CHAPTER</span><span>数字的边界<b aria-hidden="true">↗</b></span></a><div class="footer-meta"><span>双面都市<br>城市运行结构 × 个体感知痕迹</span><a href="about.html#sources">影像来源与项目说明 ↗</a><a href="#main">回到顶部 ↑</a></div></footer>
+<div class="live-status sr-only" role="status" aria-live="polite"></div></body></html>

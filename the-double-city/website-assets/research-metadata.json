@@ -1,0 +1,208 @@
+{
+  "original_files": 33,
+  "total_file_seconds": 3102.72,
+  "meaning": "File durations only, not travel time",
+  "location": null,
+  "capture_date": null,
+  "route_assignment": null,
+  "originals": [
+    {
+      "id": "AS024",
+      "duration_seconds": 22.56,
+      "sha256": "0d268823f7413861a1df84eb9bb2a720e577ac53e8ad0d483abefee291d4a4d3",
+      "path": "M2U00090.MPG"
+    },
+    {
+      "id": "AS025",
+      "duration_seconds": 3.36,
+      "sha256": "668b834c772e8fb57b30cde3eee0fd9a31cb5ab369dedcdf9b0578454e7be9a0",
+      "path": "M2U00091.MPG"
+    },
+    {
+      "id": "AS026",
+      "duration_seconds": 17.28,
+      "sha256": "4e63aed45df6f1e98288acd414fd6f780ddb56ccbb79a4993f449c1de9643927",
+      "path": "M2U00092.MPG"
+    },
+    {
+      "id": "AS027",
+      "duration_seconds": 63.84,
+      "sha256": "9033264d3bb0318134be1a9e9513759925ccc3e286de38b53206f873285351be",
+      "path": "M2U00093.MPG"
+    },
+    {
+      "id": "AS028",
+      "duration_seconds": 11.04,
+      "sha256": "0115b36d8ba1728541011df5eecca596dc4944ad60e4756d4a5aefc877fef01b",
+      "path": "M2U00094.MPG"
+    },
+    {
+      "id": "AS029",
+      "duration_seconds": 11.52,
+      "sha256": "3918a273527168f74d545a5f1166bec9e95f3a61218265c8dbc61abc167fffd4",
+      "path": "M2U00095.MPG"
+    },
+    {
+      "id": "AS030",
+      "duration_seconds": 9.6,
+      "sha256": "eb7264cca4efd0b772b44ac46e73cfc5910870ba0c33c7a975751aede0c6930e",
+      "path": "M2U00096.MPG"
+    },
+    {
+      "id": "AS031",
+      "duration_seconds": 9.12,
+      "sha256": "469bd551746e8acf03a1e03baee996ee2933acd2806b6ec69c5a35fc07db686e",
+      "path": "M2U00097.MPG"
+    },
+    {
+      "id": "AS032",
+      "duration_seconds": 16.32,
+      "sha256": "56572607b0256b345177990a9e043526fa27a33a1fb1e76545e61eca2f78c03c",
+      "path": "M2U00098.MPG"
+    },
+    {
+      "id": "AS033",
+      "duration_seconds": 39.84,
+      "sha256": "cc0f68ded099a9e2e3b65418dbe97ca57e761f8676807790cc393fe3639e00d6",
+      "path": "M2U00099.MPG"
+    },
+    {
+      "id": "AS034",
+      "duration_seconds": 175.68,
+      "sha256": "c5863fdf38252935b4c2cf3d71f3e0866d06f01bb6c290d5d6650eeed42b81ad",
+      "path": "M2U00100.MPG"
+    },
+    {
+      "id": "AS035",
+      "duration_seconds": 89.76,
+      "sha256": "6d4f319247754792fb463d24a93968a631bce80605153f8b0b629e04a5ede637",
+      "path": "M2U00101.MPG"
+    },
+    {
+      "id": "AS036",
+      "duration_seconds": 64.8,
+      "sha256": "9dbd704e1e5abb354ede3271ac1e7067c49b04b79ef520303540d747b5175dff",
+      "path": "M2U00102.MPG"
+    },
+    {
+      "id": "AS037",
+      "duration_seconds": 99.84,
+      "sha256": "5585b63620c6163fc7ca1a15715001429d0d11098cc8ad4c010e4384b5695790",
+      "path": "M2U00103.MPG"
+    },
+    {
+      "id": "AS038",
+      "duration_seconds": 40.32,
+      "sha256": "a7d1a43b93ca8c391d3db757b73b46b43978368a3c7583d2a14c6846407f481d",
+      "path": "M2U00104.MPG"
+    },
+    {
+      "id": "AS039",
+      "duration_seconds": 26.88,
+      "sha256": "4a2ea0a5b458fb71899618dbf0ee54a631f2b923f828db57466adf0e97917ce1",
+      "path": "M2U00105.MPG"
+    },
+    {
+      "id": "AS040",
+      "duration_seconds": 12,
+      "sha256": "bfce36f80f59c0fa0486b62f4aa63e770b8e623419d4eb382575d09c2415d6f9",
+      "path": "M2U00106.MPG"
+    },
+    {
+      "id": "AS041",
+      "duration_seconds": 3.36,
+      "sha256": "6543fcdae9ebb4d97ebab84d0e7e091af7fcfb0daaa12933e321e8928b11f81f",
+      "path": "M2U00107.MPG"
+    },
+    {
+      "id": "AS042",
+      "duration_seconds": 4.32,
+      "sha256": "9e272e89bdb8f95341d2c5897ee426d188164c2d33530c28cac8806c9a35525a",
+      "path": "M2U00108.MPG"
+    },
+    {
+      "id": "AS043",
+      "duration_seconds": 62.88,
+      "sha256": "179ad75f1ec3a3b2d70002292f6fc63a7510d82507db6fbff9a3b4237a1ec0d5",
+      "path": "M2U00109.MPG"
+    },
+    {
+      "id": "AS044",
+      "duration_seconds": 87.84,
+      "sha256": "344140e48192ecd59ed8dd7b9688684a3e3d89ddac9adb0aca97d17cfc6ea710",
+      "path": "M2U00110.MPG"
+    },
+    {
+      "id": "AS045",
+      "duration_seconds": 44.16,
+      "sha256": "f3f7e9aeeb585204bf0ff5c478c4a325d4e5aff38c8784b27f65986a3eb8a0d6",
+      "path": "M2U00111.MPG"
+    },
+    {
+      "id": "AS046",
+      "duration_seconds": 5.76,
+      "sha256": "4f6267a76e0d60eb2a078c28d4e50e2347c37592765f39ec41cbce7b65aec94b",
+      "path": "M2U00112.MPG"
+    },
+    {
+      "id": "AS047",
+      "duration_seconds": 116.64,
+      "sha256": "06f2feeedd49340a47d685c9d69deab0c5083ff342365b499be9b540f589f166",
+      "path": "M2U00113.MPG"
+    },
+    {
+      "id": "AS048",
+      "duration_seconds": 152.64,
+      "sha256": "b9d604462fcbf5f4dda15db60e6f651a6f4491a6faadaba718df0d7447bbcc3e",
+      "path": "M2U00114.MPG"
+    },
+    {
+      "id": "AS049",
+      "duration_seconds": 15.36,
+      "sha256": "d173c0cfaa8af86cf4e88a2fe6fa010b67d2fd8fcecf7a6591d8b812ad3a043f",
+      "path": "M2U00115.MPG"
+    },
+    {
+      "id": "AS050",
+      "duration_seconds": 159.36,
+      "sha256": "85eb02bffa136a6a79899668535d57aa491abc16a3168fa6e1da0cb1c38579dd",
+      "path": "M2U00116.MPG"
+    },
+    {
+      "id": "AS051",
+      "duration_seconds": 34.56,
+      "sha256": "cab59902dbe8233b09de1a57b68ce099bc06062bc5ceb823e94671c9bfa986b1",
+      "path": "M2U00117.MPG"
+    },
+    {
+      "id": "AS052",
+      "duration_seconds": 1134.72,
+      "sha256": "12d7d0b77039bf3202caa0e0ad941c7653e85fbd885686cafc52600436182937",
+      "path": "M2U00118.MPG"
+    },
+    {
+      "id": "AS053",
+      "duration_seconds": 239.04,
+      "sha256": "e156afb139f49b259f6c136faca4447d98f0791c12fdaa8967f6e8e1cda9c96c",
+      "path": "M2U00119.MPG"
+    },
+    {
+      "id": "AS054",
+      "duration_seconds": 83.52,
+      "sha256": "96a6de943c6b0f68f1121886de68c9d8b8782c4aad556b67051ccd1a6dcfb95e",
+      "path": "M2U00120.MPG"
+    },
+    {
+      "id": "AS055",
+      "duration_seconds": 10.08,
+      "sha256": "57c550fec748d1ddfc509c938735db9cf08b0299723e5503c22e214915039955",
+      "path": "M2U00121.MPG"
+    },
+    {
+      "id": "AS056",
+      "duration_seconds": 234.72,
+      "sha256": "dc7ef71e01c6100ad1d291ae06b73a8ca517935e1eba5b85b8b0b80124f34f80",
+      "path": "M2U00122.MPG"
+    }
+  ]
+}
