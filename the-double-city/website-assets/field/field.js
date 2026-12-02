@@ -138,6 +138,7 @@ save.addEventListener("click", () => {
 
 const publishedStatic = document.documentElement.hasAttribute("data-static-release") || /(^|\.)github\.io$/i.test(location.hostname);
 async function requestSurvey(options) {
+  if (publishedStatic) return window.CityCommunity.surveyRequest(options);
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 10000);
   try {
@@ -148,11 +149,11 @@ async function requestSurvey(options) {
     clearTimeout(timeout);
   }
 }
-if (!publishedStatic && /^https?:$/.test(location.protocol) && window.crypto?.randomUUID) {
+if (/^https?:$/.test(location.protocol) && window.crypto?.randomUUID) {
   requestSurvey({ method: "GET" }).then(({response, data}) => {
     if (!response.ok || data?.accepting !== true) return;
     accepting = true;
-    document.getElementById("submit-note").textContent = "这份问卷可匿名交给项目作者。只有点击「匿名交回问卷」才会发送，也可下载自留。";
+    document.getElementById("submit-note").textContent = "点击交回后，回答存入项目数据库，项目作者可查看完整回答；本页只公开各选项人数和比例。也可下载自留。";
     updateControls(collect());
   }).catch(() => {});
 }
@@ -182,7 +183,8 @@ form.addEventListener("submit", async event => {
       statusLine.textContent = "服务未接受这份回答。可检查后重新交回，或下载留存。";
     } else if (response.ok && data?.ok === true) {
       delivery = "sent";
-      statusLine.textContent = "这份回答已匿名交回。可下载留存，或填写新的一份。";
+      statusLine.textContent = "这份回答已匿名交回。可在下方查看大家的选择比例。";
+      window.CityCommunity?.refreshSurvey();
     } else {
       throw new Error("Unconfirmed response");
     }

@@ -620,6 +620,16 @@
       "sha256": "4783a49e36777b61a7b8c78d8e8f493931e25625a9acf9b1fd66c4201d3671b3"
     },
     {
+      "path": "share/survey.png",
+      "bytes": 7346,
+      "sha256": "215ae0b989ec6be3eba3a7887a706e1cb1225d769e3ed9c600092e2fab99cfc2"
+    },
+    {
+      "path": "share/website.png",
+      "bytes": 6238,
+      "sha256": "ca73dd13b31f98e9bde88eb39709229a0f7378a86121f966d7228e39052ded11"
+    },
+    {
       "width": 1200,
       "height": 800,
       "sources": [],

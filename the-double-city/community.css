@@ -1,0 +1,24 @@
+.share-edition{background:var(--paper);color:var(--ink)}
+.share-edition h2,.survey-results h2,.public-wall h2{font-size:clamp(28px,4vw,58px);margin:0;line-height:1.15}
+.share-codes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:780px;margin-top:32px}
+.share-codes figure{margin:0}.share-codes img{width:100%;max-width:300px;height:auto;display:block}
+.share-codes figcaption{margin-top:16px}.share-codes a{display:block;text-decoration:underline;text-underline-offset:4px}
+.public-choice{display:flex!important;align-items:center;gap:12px;margin-top:20px;line-height:1.6;font-size:15px!important}
+.public-choice input{width:22px!important;height:22px;flex-shrink:0;accent-color:var(--blue)}
+.survey-results{background:var(--paper);color:var(--ink);border-top:1px solid var(--ink)}
+.result-method{font-size:14px;max-width:48em}
+#survey-charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:30px}
+.result-question{border-top:2px solid var(--ink);padding-top:16px}
+.result-question h3{font-size:22px;margin:0}.result-question>p{font-size:13px}
+.result-row{display:grid;grid-template-columns:1fr auto;gap:5px;padding:8px 0;font-size:14px}
+.result-bar{grid-column:1/-1;background:rgb(24 32 71 / .08);height:9px}
+.result-bar:after{content:"";display:block;width:var(--rate);height:100%;background:var(--blue)}
+.public-wall{background:var(--ink);color:var(--paper)}
+#public-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.public-record{border-top:1px solid currentColor;padding:22px 0;min-width:0}
+.public-record small{color:var(--acid)}.public-record h3{font-size:26px;line-height:1.4}
+.public-record p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
+.public-record time{font-size:12px}
+#more-public{background:var(--acid);color:var(--ink);padding:12px 20px}
+@media(max-width:640px){#survey-charts,#public-notes{grid-template-columns:1fr}.share-codes{gap:16px}.share-codes figcaption{font-size:12px}}
+

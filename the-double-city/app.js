@@ -613,6 +613,7 @@ if ($("#note-form")) {
         title = document.createElement("h3"),
         body = document.createElement("p");
       title.textContent = note.title;
+      if (note.publicId) title.append(" · 已公开");
       body.textContent = note.body;
       content.append(title, body);
       if (typeof note.date === "string") {
@@ -621,9 +622,9 @@ if ($("#note-form")) {
         content.append(date);
       }
       const remove = document.createElement("button");
-      remove.textContent = "移除 ×";
+      remove.textContent = note.publicId ? "撤回公开并移除 ×" : "移除 ×";
       remove.setAttribute("aria-label", "移除笔记：" + note.title);
-      remove.addEventListener("click", () => {
+      remove.addEventListener("click", async () => {
         notes = read();
         const match = notes.findIndex(
           (n) =>
@@ -633,6 +634,13 @@ if ($("#note-form")) {
         );
         if (match < 0) return;
         const entry = notes[match];
+        if (entry.publicId) {
+          remove.disabled = true;
+          try { await window.CityCommunity.withdrawNote(entry); }
+          catch { remove.disabled = false; noteStatus.textContent = "撤回未能确认，笔记仍保留，可稍后重试"; return; }
+          delete entry.publicId; delete entry.publicSecret;
+          window.CityCommunity.refreshNotes();
+        }
         if (!persist(notes.filter((_, i) => i !== match))) {
           noteStatus.textContent = "浏览器未能移除这则笔记";
           return;
@@ -649,7 +657,7 @@ if ($("#note-form")) {
   }
   notes = read();
   renderNotes();
-  noteForm.addEventListener("submit", (event) => {
+  noteForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const title = $("#note-title").value.trim(),
       body = $("#note-body").value.trim();
@@ -658,6 +666,19 @@ if ($("#note-form")) {
       return;
     }
     const entry = { title, body, date: new Date().toLocaleDateString("zh-CN") };
+    const submit = noteForm.querySelector("button[type=submit]");
+    if (submit.disabled) return;
+    if ($("#note-public")?.checked) {
+      submit.disabled = true;
+      noteStatus.textContent = "正在公开这则笔记…";
+      try {
+        const published = await window.CityCommunity.publishNote(title, body);
+        Object.assign(entry, published);
+      } catch {
+        noteStatus.textContent = "公开尚未确认，草稿已保留。可重试，或取消公开后保存为个人笔记。";
+        return;
+      } finally { submit.disabled = false; }
+    }
     if (!persist([entry, ...read()])) {
       noteStatus.textContent = "浏览器未能保存笔记，草稿仍在表单中，请导出留存";
       return;
@@ -665,7 +686,9 @@ if ($("#note-form")) {
     noteForm.reset();
     rememberDraft(null);
     renderNotes();
-    noteStatus.textContent = "已保存在当前浏览器";
+    noteStatus.textContent = entry.publicId ? "已公开，同时保存在我的片段中" : "已保存在当前浏览器";
+    window.CityCommunity?.clearTicket();
+    window.CityCommunity?.refreshNotes();
   });
   noteForm.querySelector("button[type=submit]").disabled = false;
   $("#note-undo button").addEventListener("click", () => {
